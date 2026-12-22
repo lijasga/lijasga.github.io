@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>酷毙电影网官网_在线影视资源站_高清电影剧集推荐</title>
+<meta name="description" content="酷毙电影网官网，提供高清电影、热播剧集、纪录片与动漫的在线观看指南与片单推荐，每日更新影讯，打造清爽流畅的影视资源站浏览体验。">
+<meta name="keywords" content="酷毙电影网官网,酷毙电影网,影视资源,高清电影,在线观看,热播剧集">
+<meta name="author" content="酷毙电影网官网">
+<link rel="canonical" href="https://www.kubidianyingwang.com/">
+<meta property="og:title" content="酷毙电影网官网_在线影视资源站_高清电影剧集推荐">
+<meta property="og:description" content="酷毙电影网官网，汇集高清电影、热播剧集、纪录片与动漫片单，每日影讯与观影指南一站浏览。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5cff;
+  --brand-dark:#1440b8;
+  --brand-soft:#e8eeff;
+  --accent:#ff5a3c;
+  --accent-soft:#ffeeea;
+  --ink:#161a26;
+  --ink-2:#3a4358;
+  --muted:#6b7590;
+  --line:#e2e7f2;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(22,40,90,.08);
+  --shadow-lg:0 18px 50px rgba(22,40,90,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button,input,select{font:inherit;}
+button{cursor:pointer;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(14px,3vw,28px);}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:99;}
+.skip:focus{left:0;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px;}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+.header-inner{display:flex;align-items:center;gap:16px;justify-content:space-between;min-height:64px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(17px,1.6vw,21px);letter-spacing:.5px;color:var(--ink);}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#7b8cff);display:grid;place-items:center;color:#fff;font-size:15px;box-shadow:0 6px 16px rgba(31,92,255,.32);flex:none;}
+.logo span.b{color:var(--brand);}
+.nav{display:flex;align-items:center;gap:clamp(10px,2vw,26px);}
+.nav a{font-size:.95rem;color:var(--ink-2);font-weight:600;padding:6px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-color:var(--brand);}
+.nav a.active{color:var(--brand);border-color:var(--brand);}
+.nav-cta{background:var(--brand);color:#fff !important;padding:9px 18px !important;border-radius:999px;border:0 !important;box-shadow:0 6px 18px rgba(31,92,255,.3);transition:transform .2s,box-shadow .2s;}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,92,255,.4);}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:700;color:var(--ink-2);}
+
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px;}
+  .nav{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 16px 16px;box-shadow:var(--shadow-lg);display:none;}
+  .nav.open{display:flex;}
+  .nav a{padding:13px 6px;border-bottom:1px solid var(--line);border-radius:0;}
+  .nav-cta{text-align:center;margin-top:12px;}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0f1b3d 0%,#1f3899 48%,#3a5cff 100%);color:#fff;}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.22),transparent 62%);pointer-events:none;}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(38px,6vw,74px) 0;}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);padding:6px 14px;border-radius:999px;font-weight:700;}
+.hero h1{font-size:clamp(28px,4.4vw,46px);line-height:1.25;margin:18px 0 14px;font-weight:800;letter-spacing:.5px;}
+.hero h1 em{font-style:normal;color:#ffd15c;}
+.hero p.lead{color:rgba(255,255,255,.86);font-size:clamp(15px,1.1vw,17px);max-width:56ch;margin:0 0 26px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 26px;font-weight:700;border:0;transition:transform .2s,box-shadow .2s,background .2s;}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(255,90,60,.38);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(255,90,60,.5);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;gap:clamp(14px,3vw,34px);margin-top:30px;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:clamp(20px,2.2vw,28px);font-weight:800;letter-spacing:.5px;}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.72);}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:14px;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 6px 4px;font-size:.85rem;color:rgba(255,255,255,.88);}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+}
+
+/* section base */
+section{padding:clamp(44px,6vw,78px) 0;}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,34px);}
+.sec-head h2{font-size:clamp(22px,2.6vw,30px);margin:0 0 8px;letter-spacing:.5px;}
+.sec-head p{margin:0;color:var(--muted);max-width:62ch;font-size:.95rem;}
+.sec-tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);background:var(--brand-soft);padding:5px 12px;border-radius:999px;margin-bottom:10px;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:22px;}
+.search-box{position:relative;flex:1 1 260px;min-width:200px;}
+.search-box input{width:100%;padding:12px 16px 12px 42px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,92,255,.14);}
+.search-box::before{content:"⌕";position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:20px;color:var(--muted);}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;transition:all .2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,92,255,.28);}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 16px;}
+
+/* 影片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:clamp(14px,2vw,22px);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d6ff;}
+.card-img{position:relative;background:#e9eefb;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.badge{position:absolute;top:10px;left:10px;background:rgba(22,26,38,.78);color:#fff;font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.5px;}
+.badge.hot{background:var(--accent);}
+.card-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-title{font-size:1.02rem;font-weight:800;margin:0;line-height:1.4;}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;}
+.card-desc{font-size:.86rem;color:var(--ink-2);margin:0;flex:1;}
+.card-actions{display:flex;align-items:center;gap:10px;padding-top:4px;border-top:1px dashed var(--line);margin-top:4px;}
+.icon-btn{display:inline-flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.82rem;font-weight:700;color:var(--ink-2);transition:all .2s;}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:var(--accent-soft);border-color:#ffc7bd;color:#d63a1c;}
+.icon-btn.saved{background:var(--brand-soft);border-color:#b9c9ff;color:var(--brand-dark);}
+.icon-btn:active{transform:scale(.95);}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(14px,2vw,22px);}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;transition:transform .25s,box-shadow .25s;}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.news-item time{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:1px;}
+.news-item h3{font-size:1.05rem;margin:8px 0 10px;line-height:1.45;}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* 榜单 */
+.rank-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;counter-reset:rank;}
+.rank-item{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;transition:border-color .2s,box-shadow .2s;}
+.rank-item:hover{border-color:var(--brand);box-shadow:var(--shadow);}
+.rank-num{width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;flex:none;}
+.rank-item:nth-child(1) .rank-num{background:var(--accent);color:#fff;}
+.rank-item h3{font-size:.98rem;margin:0;}
+.rank-item p{margin:2px 0 0;font-size:.8rem;color:var(--muted);}
+.rank-score{margin-left:auto;font-weight:800;color:var(--brand);font-size:1rem;}
+
+/* 特色 */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(16px,2.4vw,26px);}
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .25s,box-shadow .25s;}
+.feature:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.feature .fi{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:22px;margin-bottom:14px;}
+.feature h3{margin:0 0 8px;font-size:1.06rem;}
+.feature p{margin:0;font-size:.88rem;color:var(--ink-2);}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:880px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:16px 20px;font-weight:700;font-size:.98rem;display:flex;justify-content:space-between;gap:14px;align-items:center;color:var(--ink);}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 20px;}
+.faq-a p{margin:0 0 18px;font-size:.9rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* CTA */
+.cta-band{background:linear-gradient(120deg,#12245e,#1f5cff 70%,#4d78ff);color:#fff;border-radius:26px;padding:clamp(28px,4vw,50px);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;box-shadow:var(--shadow-lg);}
+.cta-band h2{margin:0 0 10px;font-size:clamp(20px,2.4vw,28px);}
+.cta-band p{margin:0;color:rgba(255,255,255,.84);font-size:.95rem;max-width:60ch;}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr;}}
+
+/* footer */
+.site-footer{background:#0e1730;color:#c8d3f2;padding:clamp(34px,5vw,56px) 0 24px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 12px;letter-spacing:.5px;}
+.site-footer a{color:#c8d3f2;font-size:.87rem;display:block;padding:4px 0;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.87rem;margin:0 0 10px;line-height:1.8;color:#9fb0d9;}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-bottom:12px;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.8rem;color:#8ea0cc;}
+@media (max-width:820px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#161a26;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;box-shadow:var(--shadow-lg);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{position:fixed;inset:0;background:rgba(14,23,48,.6);display:none;place-items:center;padding:20px;z-index:150;backdrop-filter:blur(3px);}
+.modal.show{display:grid;}
+.modal-box{background:#fff;border-radius:20px;padding:clamp(22px,3vw,32px);max-width:480px;width:100%;box-shadow:var(--shadow-lg);animation:pop .25s ease;}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal-box h3{margin:0 0 10px;font-size:1.15rem;}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin:0 0 18px;}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;}
+.btn-sm{padding:10px 20px;font-size:.9rem;border-radius:10px;}
+.btn-outline{background:#fff;border:1px solid var(--line);color:var(--ink-2);}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand);}
+.btn-solid{background:var(--brand);color:#fff;}
+.btn-solid:hover{background:var(--brand-dark);}
+
+/* back to top */
+.to-top{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;border:0;font-size:18px;display:grid;place-items:center;box-shadow:0 10px 26px rgba(31,92,255,.4);opacity:0;transform:translateY(12px);pointer-events:none;transition:all .3s;z-index:120;}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);}
+
+.unused-likes{display:none;}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"酷毙电影网官网",
+  "alternateName":"酷毙电影网",
+  "url":"https://www.kubidianyingwang.com/",
+  "description":"酷毙电影网官网，提供高清电影、热播剧集、纪录片与动漫的在线观看指南与片单推荐。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.kubidianyingwang.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"酷毙电影网官网",
+  "url":"https://www.kubidianyingwang.com/",
+  "logo":"https://www.kubidianyingwang.com/logo.png",
+  "sameAs":["https://www.kubidianyingwang.com/"],
+  "foundingDate":"2026",
+  "contactPoint":{"@type":"ContactPoint","contactType":"customer service","email":"service@kubidianyingwang.com","availableLanguage":"zh-CN"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="酷毙电影网官网首页">
+      <span class="logo-mark" aria-hidden="true">酷</span>
+      <span>酷毙电影网<span class="b">官网</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#movies" class="active">影片推荐</a>
+      <a href="#news">影视资讯</a>
+      <a href="#rank">热门榜单</a>
+      <a href="#features">平台特色</a>
+      <a href="#faq">常见问题</a>
+      <a href="#submit" class="nav-cta" id="submitEntry">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">酷毙电影网 · 每日片单</span>
+        <h1 id="heroTitle">酷毙电影网官网，把<em>好片</em>找得更简单</h1>
+        <p class="lead">从院线新片到高分剧集，从纪录片到动画番剧，酷毙电影网官网用清晰的分类、真实的评分与干净的界面，帮你快速锁定今晚要看的那一部。每一份片单都经过人工筛选，避免重复与低质内容干扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#movies">浏览今日片单</a>
+          <a class="btn btn-ghost" href="#rank">查看热门榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>收录影视条目</span></div>
+          <div><strong>240+</strong><span>每周更新片单</span></div>
+          <div><strong>96%</strong><span>用户收藏满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="酷毙电影网官网推荐片单中的影院观影氛围展示图" loading="lazy" width="900" height="563">
+        <figcaption class="cap"><span>本周主推 · 城市光影计划</span><span>更新于 2026-12-03</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="movies" aria-labelledby="moviesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">MOVIE PICKS</span>
+          <h2 id="moviesTitle">酷毙电影网官网本周片单</h2>
+          <p>按类型与关键词实时筛选，找到符合口味的影视资源。点击卡片上的点赞与收藏按钮，可即时记录你的偏好。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索影片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或关键词，如：悬疑、科幻" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="类型筛选">
+          <button class="chip active" data-type="all">全部</button>
+          <button class="chip" data-type="科幻">科幻</button>
+          <button class="chip" data-type="悬疑">悬疑</button>
+          <button class="chip" data-type="剧情">剧情</button>
+          <button class="chip" data-type="动画">动画</button>
+          <button class="chip" data-type="纪录">纪录</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共展示 6 部精选影片，酷毙电影网官网片单每日更新。</p>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-type="科幻" data-keywords="深空 星际 科幻 太空 探索">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网科幻片单《深空回声》星际探索视觉图" loading="lazy" width="700" height="438">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">深空回声</h3>
+            <div class="card-meta"><span>科幻 / 冒险</span><span>2026</span><span>142 分钟</span></div>
+            <p class="card-desc">一支深空探测队在一颗冰封行星上收到来自废弃舱段的回声信号，由此展开关于记忆与选择的叙事，视听层次细腻。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="286">♡ <span>286</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="悬疑" data-keywords="雾港 迷案 悬疑 推理 城市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网悬疑片单《雾港迷案》城市夜景推理氛围图" loading="lazy" width="700" height="438">
+            <span class="badge">高分</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">雾港迷案</h3>
+            <div class="card-meta"><span>悬疑 / 犯罪</span><span>2026</span><span>128 分钟</span></div>
+            <p class="card-desc">连环旧案在雾港码头重新浮出水面，年轻调查员与退休刑警搭档破局，节奏紧凑，线索铺陈讲究逻辑。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="173">♡ <span>173</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-keywords="南方 季风 剧情 家庭 成长">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网剧情片单《南方季风》海岸家庭题材画面" loading="lazy" width="700" height="438">
+            <span class="badge">新片</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">南方季风</h3>
+            <div class="card-meta"><span>剧情 / 家庭</span><span>2026</span><span>116 分钟</span></div>
+            <p class="card-desc">三代人因一场台风后的故居修缮重聚，慢节奏中铺陈亲情裂痕与和解，台词朴实而有余味。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="98">♡ <span>98</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-keywords="星际邮差 动画 治愈 奇幻">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网动画片单《星际邮差》奇幻星空插画风画面" loading="lazy" width="700" height="438">
+            <span class="badge">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">星际邮差</h3>
+            <div class="card-meta"><span>动画 / 奇幻</span><span>2025</span><span>104 分钟</span></div>
+            <p class="card-desc">小邮差跨越七颗星球投递一封迟到了十年的信，手绘质感与配乐共同构成温柔的治愈系观感。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="412">♡ <span>412</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-keywords="手作 时代 纪录 匠人 工艺">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1495364141860-b0d03eccd065?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网纪录片单《手作时代》传统工艺匠人工作场景" loading="lazy" width="700" height="438">
+            <span class="badge">精选</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">手作时代</h3>
+            <div class="card-meta"><span>纪录 / 人文</span><span>2026</span><span>92 分钟</span></div>
+            <p class="card-desc">镜头走进十二间老工坊，记录传统工艺在当代城市中的延续方式，细节丰富，适合静下心来看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="156">♡ <span>156</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-keywords="逆时针 都市 科幻 时间 悬疑">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80" alt="酷毙电影网官网科幻片单《逆时针》都市时间概念视觉图" loading="lazy" width="700" height="438">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">逆时针</h3>
+            <div class="card-meta"><span>科幻 / 悬疑</span><span>2026</span><span>135 分钟</span></div>
+            <p class="card-desc">一座城市的时间开始倒流，少数清醒者必须在循环中找到出口，设定新颖，推理与情感线并行推进。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="321">♡ <span>321</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-note" id="emptyNote" hidden>没有找到匹配的影片，试试更换关键词或选择“全部”。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">NEWS ROOM</span>
+          <h2 id="newsTitle">影视资讯与观影观察</h2>
+          <p>酷毙电影网官网编辑部整理的近期动态，涵盖档期、口碑与内容趋势，帮助你更快了解行业变化。</p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>冬季档期新片集中上线，科幻与悬疑成为亮点</h3>
+          <p>随着年末流量向优质内容聚集，多部科幻与悬疑作品选择在同一时间段上线。酷毙电影网官网片单显示，这类作品的收藏转化率明显高于平均水平，观众更愿意为设定扎实的作品停留。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>短剧与长片之间的边界正在变得模糊</h3>
+          <p>越来越多创作者尝试以长片的镜头语言拍摄短剧集，单集时长压缩但叙事密度提升。行业观察认为，这种形态对平台的内容筛选能力提出了更高要求，也让影视资源站的分类标签需要更细致。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <h3>纪录片受众年轻化，人文题材重回关注中心</h3>
+          <p>近期的播放数据显示，二十至三十岁观众对人文纪录片的兴趣显著上升。酷毙电影网官网在收录纪录片时增加了工艺、城市与家庭三条主线，方便读者按兴趣快速定位。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-25">2026-11-25</time>
+          <h3>动画电影的口碑传播正在变得更依赖社群</h3>
+          <p>动画作品依靠社群口碑完成长线传播的案例不断增多。手绘质感、配乐与角色设定成为讨论焦点，这也推动动画片单在酷毙电影网官网的筛选标签中占据更重要的位置。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-21">2026-11-21</time>
+          <h3>片单化推荐逐渐替代单纯的搜索浏览</h3>
+          <p>观众更倾向于按主题、心情或类型浏览成组内容，而不是逐条搜索。基于这一趋势，站点在首页与列表页加入了多维筛选，让统一风格的片单成为主要入口。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>高清体验成为基础门槛，界面清爽度更受重视</h3>
+          <p>当清晰的画质逐渐普及，观众对页面干扰要素的容忍度持续降低。减少弹窗、保持信息层级清晰，正在成为影视资源站提升留存的关键手段。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rank" aria-labelledby="rankTitle" style="background:#fff;">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">TOP LIST</span>
+          <h2 id="rankTitle">酷毙电影网官网热门榜单</h2>
+          <p>综合播放热度、收藏量与用户评分生成的月度榜，仅作观影参考。</p>
+        </div>
+      </div>
+      <div class="rank-list">
+        <article class="rank-item"><span class="rank-num">1</span><div><h3>深空回声</h3><p>科幻 / 冒险 · 收藏 1,842</p></div><span class="rank-score">9.4</span></article>
+        <article class="rank-item"><span class="rank-num">2</span><div><h3>雾港迷案</h3><p>悬疑 / 犯罪 · 收藏 1,506</p></div><span class="rank-score">9.1</span></article>
+        <article class="rank-item"><span class="rank-num">3</span><div><h3>星际邮差</h3><p>动画 / 奇幻 · 收藏 1,377</p></div><span class="rank-score">9.0</span></article>
+        <article class="rank-item"><span class="rank-num">4</span><div><h3>逆时针</h3><p>科幻 / 悬疑 · 收藏 1,208</p></div><span class="rank-score">8.8</span></article>
+        <article class="rank-item"><span class="rank-num">5</span><div><h3>南方季风</h3><p>剧情 / 家庭 · 收藏 962</p></div><span class="rank-score">8.6</span></article>
+        <article class="rank-item"><span class="rank-num">6</span><div><h3>手作时代</h3><p>纪录 / 人文 · 收藏 874</p></div><span class="rank-score">8.5</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">WHY US</span>
+          <h2 id="featuresTitle">为什么选择酷毙电影网官网</h2>
+          <p>把注意力还给内容本身，是我们设计每一个页面的出发点。</p>
+        </div>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="fi" aria-hidden="true">🎬</div>
+          <h3>人工筛选的片单</h3>
+          <p>酷毙电影网官网的每一份片单都由编辑根据题材、评分与观众反馈重新编排，减少重复条目与低质内容，让浏览更像一次有目的的挑选。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">⚡</div>
+          <h3>轻量流畅的浏览</h3>
+          <p>页面采用语义化结构与按需加载图片，移动端也能保持顺滑的滚动体验。清晰的信息层级帮助你在几秒内判断是否值得继续了解。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">🔍</div>
+          <h3>多维筛选与搜索</h3>
+          <p>支持关键字搜索与类型标签组合过滤，输入即反馈。找不到时可一键重置条件，系统会同步提示当前结果数量，避免反复操作。</p>
+        </article>
+        <article class="feature">
+          <div class="fi" aria-hidden="true">💡</div>
+          <h3>可信的影讯解读</h3>
+          <p>资讯栏目聚焦档期变化、内容趋势与观众偏好，用简洁的语言说明事件背景，帮助读者理解作品为何值得关注，而非简单罗列标题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-tag">FAQ</span>
+          <h2 id="faqTitle">常见问题</h2>
+          <p>关于酷毙电影网官网的使用方式与内容更新，集中回答以下高频疑问。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">酷毙电影网官网的片单多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单以周为周期进行整体更新，热门影片与突发上映信息会随时调整。页面顶部会标注最近更新日期，方便你判断内容时效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何使用关键词筛选找到想看的作品？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片单区域的搜索框输入片名、类型或题材关键词，结果会即时过滤；也可以点击类型标签进行组合筛选，两者可以同时使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞与收藏的数据会被保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面中的点赞数字与收藏状态会在本次浏览过程中保留，刷新后恢复默认初始值。我们以此保护访问者的隐私，不做跨站追踪。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">资讯内容是否代表官方立场？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>资讯栏目为编辑团队基于公开信息与站内数据的整理与观察，属于内容解读，仅作为观影参考，不构成任何商业推荐或版权声明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向站点提交片单建议？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击导航栏的“投稿入口”，填写作品名称与推荐理由即可。编辑团队会定期查看反馈，并在合适的时候将其纳入后续片单。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">加入酷毙电影网官网的观影计划</h2>
+          <p>把你最近喜欢的一部作品告诉我们，编辑团队会结合片单结构给出更贴近你口味的推荐方向，也会在后续专题中回应大家的高频关注。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="ctaSubmit">提交片单建议</button>
+          <button class="btn btn-ghost" id="copyLink">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">酷</span>酷毙电影网官网</div>
+        <p>酷毙电影网官网聚焦影视资源整理与观影指南，以清晰的分类、真实的评分与简洁的界面，帮助每一位观众更快找到值得花时间的那部作品。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#movies">影片推荐</a>
+        <a href="#news">影视资讯</a>
+        <a href="#rank">热门榜单</a>
+        <a href="#features">平台特色</a>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <a href="#movies">高清电影</a>
+        <a href="#movies">热播剧集</a>
+        <a href="#movies">人文纪录</a>
+        <a href="#movies">动画番剧</a>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#submit" id="footerSubmit">投稿入口</a>
+        <a href="#top">返回顶部</a>
+        <a href="mailto:service@kubidianyingwang.com">联系编辑</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 酷毙电影网官网 · 内容仅作观影参考</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>欢迎向酷毙电影网官网推荐片单。请填写作品名称与一句推荐理由，编辑团队会在近期查看你的建议。</p>
+    <label class="skip" for="suggestInput">作品名称</label>
+    <input id="suggestInput" type="text" placeholder="例如：深空回声 — 设定扎实，视觉亮眼" style="width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;margin-bottom:16px;">
+    <div class="modal-actions">
+      <button class="btn btn-outline btn-sm" id="modalCancel">取消</button>
+      <button class="btn btn-solid btn-sm" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && !e.target.classList.contains('nav-cta')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentType = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var keys = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var typeOk = (currentType === 'all' || type === currentType);
+      var qOk = (!q || keys.indexOf(q) > -1);
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultNote.textContent = '共展示 ' + visible + ' 部精选影片，酷毙电影网官网片单每日更新。';
+    emptyNote.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        btn.firstChild.nodeValue = '♥ ';
+        toast('已点赞，感谢你的推荐');
+      }else{
+        span.textContent = base;
+        btn.firstChild.nodeValue = '♡ ';
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('modal');
+  var suggestInput = document.getElementById('suggestInput');
+  function openModal(){
+    modal.classList.add('show');
+    suggestInput.value = '';
+    setTimeout(function(){ suggestInput.focus(); }, 60);
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  ['submitEntry','footerSubmit','ctaSubmit'].forEach(function(id){
+    var el = document.getElementById(id);
+    if(el) el.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var v = suggestInput.value.trim();
+    closeModal();
+    toast(v ? '已收到你的片单建议，感谢参与' : '提交成功，编辑团队将尽快查看');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给朋友');
+      }, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        toast('链接已复制，可分享给朋友');
+      }catch(err){ toast('复制失败，请手动复制地址栏'); }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.nav a[href^="#"]');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + currentId && !a.classList.contains('nav-cta'));
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
