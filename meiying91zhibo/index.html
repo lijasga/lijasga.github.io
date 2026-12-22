@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魅影9.1直播_魅影9.1直播回放_魅影9.1直播节目单</title>
+<meta name="description" content="魅影9.1直播官方站点，提供魅影9.1直播节目单、魅影9.1直播回放、主播阵容与直播间时间表，第一时间掌握魅影9.1直播每日开播安排与看点解析。">
+<meta name="keywords" content="魅影9.1直播,魅影9.1直播回放,魅影9.1直播节目单">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="魅影9.1直播_魅影9.1直播回放_魅影9.1直播节目单">
+<meta property="og:description" content="魅影9.1直播官方站点，魅影9.1直播节目单、回放与主播阵容一站查看。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.meiying91.example/">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#2c1e6f;
+  --brand-light:#8f7bff;
+  --accent:#ff6a3d;
+  --accent-soft:#ffe6dc;
+  --ink:#1b1a2b;
+  --ink-soft:#5a5870;
+  --bg:#f6f5fc;
+  --card:#ffffff;
+  --line:#e4e2f2;
+  --ok:#12a06a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,29,110,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;
+  font-size:clamp(1.05rem,2.4vw,1.35rem);letter-spacing:.5px;color:var(--brand-deep);
+  flex-shrink:0;
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(91,61,245,.32);
+}
+.nav{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#ece9ff;color:var(--brand-deep);}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  background:var(--card);border:1px solid var(--line);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:transform .25s,opacity .2s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 12% -10%, #dcd4ff 0%, transparent 62%),
+    radial-gradient(760px 420px at 92% 6%, #ffe0d2 0%, transparent 60%),
+    linear-gradient(180deg,#f7f5ff 0%, var(--bg) 100%);
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .9rem;font-size:.82rem;color:var(--brand-deep);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,106,61,.18);}
+h1{
+  font-size:clamp(1.75rem,4.6vw,2.85rem);
+  line-height:1.28;margin:1rem 0 .9rem;letter-spacing:-.5px;color:var(--brand-deep);
+}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 66%, #dcd4ff 0);}
+.hero p.lead{font-size:clamp(.98rem,1.9vw,1.08rem);color:var(--ink-soft);margin:0 0 1.5rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#7a5cff);color:#fff;box-shadow:0 12px 26px rgba(91,61,245,.32);}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 16px 34px rgba(91,61,245,.4);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand-light);color:var(--brand);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.7rem;flex-wrap:wrap;}
+.stat b{display:block;font-size:1.4rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(43,29,110,.22);
+  aspect-ratio:4/3;object-fit:cover;
+  background:linear-gradient(135deg,#5b3df5,#8f7bff);
+}
+.live-badge{
+  position:absolute;left:1rem;top:1rem;
+  background:rgba(255,255,255,.94);color:#c7340c;font-weight:700;font-size:.8rem;
+  padding:.32rem .75rem;border-radius:999px;display:flex;align-items:center;gap:.4rem;
+  box-shadow:var(--shadow);
+}
+.live-badge i{width:8px;height:8px;border-radius:50%;background:#ff4d2d;animation:pulse 1.6s infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1);}50%{opacity:.45;transform:scale(.8);}}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head .tag{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;}
+h2{font-size:clamp(1.35rem,3.1vw,1.95rem);margin:.35rem 0 .7rem;color:var(--brand-deep);line-height:1.35;}
+h2 span{color:var(--brand);}
+.section-head p{color:var(--ink-soft);margin:0;}
+h3{font-size:1.06rem;margin:0 0 .5rem;color:var(--brand-deep);}
+
+/* ---------- Schedule ---------- */
+.schedule-panel{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:clamp(1rem,2.5vw,1.6rem);border:1px solid var(--line);
+}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem;align-items:center;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;font-size:.87rem;font-weight:600;
+  background:#f0eefe;color:var(--brand-deep);border:1px solid transparent;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-light);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,61,245,.28);}
+.program-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1rem;}
+.program{
+  border:1px solid var(--line);border-radius:14px;padding:1rem 1.05rem;background:#fdfcff;
+  transition:transform .18s,box-shadow .22s,border-color .2s;
+}
+.program:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(43,29,110,.12);border-color:#d6cfff;}
+.program .time{
+  font-weight:800;color:var(--brand);font-size:.95rem;display:flex;justify-content:space-between;align-items:center;
+}
+.program .time small{background:var(--accent-soft);color:#b8451f;border-radius:8px;padding:.1rem .5rem;font-weight:700;font-size:.75rem;}
+.program p{color:var(--ink-soft);font-size:.9rem;margin:.5rem 0 .7rem;}
+.program .meta{font-size:.78rem;color:#807ea0;}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:1.6rem 0;font-size:.95rem;}
+
+/* ---------- Anchor cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .24s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(43,29,110,.15);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:.35rem 0 .9rem;flex:1;}
+.card-foot{display:flex;align-items:center;gap:.7rem;justify-content:space-between;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;
+  padding:.36rem .75rem;border-radius:999px;border:1px solid var(--line);
+  color:var(--ink-soft);background:#fff;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand);}
+.icon-btn.active{background:#fff1ea;border-color:#ffc4ad;color:#c7340c;font-weight:700;}
+.icon-btn.ranting{background:#eaf7f1;border-color:#b9e6d2;color:var(--ok);font-weight:700;}
+.share-tip{font-size:.78rem;color:var(--ok);opacity:0;transition:opacity .25s;}
+.share-tip.show{opacity:1;}
+
+/* ---------- Articles ---------- */
+.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.article{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.25rem 1.3rem;
+  transition:border-color .2s,transform .2s;
+}
+.article:hover{border-color:#d3caff;transform:translateY(-3px);}
+.article h3{font-size:1.05rem;}
+.article p{color:var(--ink-soft);font-size:.92rem;margin:.4rem 0 .8rem;}
+.article-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.6rem;}
+.tag-pill{font-size:.74rem;background:#f0eefe;color:var(--brand);padding:.12rem .55rem;border-radius:6px;font-weight:600;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;font-weight:700;text-align:left;color:var(--brand-deep);font-size:.98rem;
+}
+.faq-q:hover{background:#faf9ff;}
+.faq-q .plus{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:#f0eefe;color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s,background .2s;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;}
+.faq-a p{margin:0 0 1.05rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* ---------- Comments ---------- */
+.comment-box{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.2rem 1.3rem;box-shadow:var(--shadow);}
+.comment{margin-bottom:1rem;border-bottom:1px dashed var(--line);padding-bottom:1rem;}
+.comment:last-child{border-bottom:none;margin-bottom:0;}
+.comment .who{font-weight:700;font-size:.92rem;color:var(--brand-deep);display:flex;gap:.6rem;align-items:center;}
+.comment .who small{font-weight:500;color:#8e8ca8;font-size:.78rem;}
+.comment p{font-size:.92rem;color:var(--ink-soft);margin:.35rem 0 0;}
+
+/* ---------- Toast & Back ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 16px 34px rgba(28,18,74,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:0 12px 26px rgba(91,61,245,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:linear-gradient(180deg,#241a5c,#1a1246);color:#ded9ff;padding:2.8rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{font-size:.95rem;color:#fff;margin:0 0 .7rem;}
+.site-footer p,.site-footer li{font-size:.86rem;color:#beb7e8;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#a79fd6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    padding:.8rem 1rem 1rem;gap:.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);}
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;}
+  .nav-toggle{display:flex;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .to-top{right:.8rem;bottom:1rem;}
+}
+@media (max-width:480px){
+  html{font-size:15px;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .program-list{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="魅影9.1直播首页">
+      <span class="logo-mark">91</span>
+      <span>魅影9.1直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#schedule">节目单</a>
+      <a href="#anchors">主播阵容</a>
+      <a href="#replay">回放精选</a>
+      <a href="#insight">看点解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#talk">观众互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i class="dot" aria-hidden="true"></i>魅影9.1直播 · 每日 19:00 准时开播</span>
+        <h1>魅影9.1直播：<em>每晚准时上线</em>的实时互动演播厅</h1>
+        <p class="lead">魅影9.1直播是一个围绕实时互动、节目编排与观众共创打造的线上演播品牌。这里汇集魅影9.1直播节目单、魅影9.1直播回放与主播阵容三大核心内容，帮助每一位观众在开播前就知道今晚看什么、谁来播、有哪些值得守候的环节。魅影9.1直播坚持固定时段、固定节奏，让每一次打开页面都成为一次可预期的期待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日节目单</a>
+          <a class="btn btn-ghost" href="#replay">浏览直播回放</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>19:00</b><span>每晚固定开播</span></div>
+          <div class="stat"><b>36 位</b><span>签约主播阵容</span></div>
+          <div class="stat"><b>260+</b><span>累计直播场次</span></div>
+          <div class="stat"><b>4.9/5</b><span>观众满意度评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70"
+             alt="魅影9.1直播演播厅内主播正在进行实时互动的画面" loading="eager" width="900" height="675">
+        <span class="live-badge"><i aria-hidden="true"></i>LIVE · 魅影9.1直播正在进行</span>
+      </figure>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Schedule</div>
+        <h2>魅影9.1直播<span>节目单</span>：一周排期一目了然</h2>
+        <p>魅影9.1直播节目单按主题分类编排，覆盖音乐、访谈、游戏、生活与深夜陪伴五大板块。点击下方标签可实时筛选，找到最符合你今晚心情的那一场。</p>
+      </div>
+      <div class="schedule-panel">
+        <div class="filter-bar" role="group" aria-label="按主题筛选魅影9.1直播节目">
+          <button class="chip" data-filter="all" aria-pressed="true">全部节目</button>
+          <button class="chip" data-filter="music" aria-pressed="false">音乐现场</button>
+          <button class="chip" data-filter="talk" aria-pressed="false">深度访谈</button>
+          <button class="chip" data-filter="game" aria-pressed="false">游戏互动</button>
+          <button class="chip" data-filter="life" aria-pressed="false">生活方式</button>
+          <button class="chip" data-filter="night" aria-pressed="false">深夜陪伴</button>
+        </div>
+        <div class="program-list" id="programList">
+          <article class="program" data-cat="music">
+            <div class="time">周一 19:00 <small>音乐现场</small></div>
+            <h3>魅影9.1直播·开场声场</h3>
+            <p>以轻电子与原声混搭开场，主播与乐队连线的实时合奏环节，是魅影9.1直播每周的第一道光。</p>
+            <div class="meta">时长约 110 分钟 · 主讲：阿澈、南屿</div>
+          </article>
+          <article class="program" data-cat="talk">
+            <div class="time">周二 20:00 <small>深度访谈</small></div>
+            <h3>魅影9.1直播·长桌对谈</h3>
+            <p>邀请幕后制作人、舞台灯光师与声音设计师入座，聊直播间如何在一夜之间被搭成一座舞台。</p>
+            <div class="meta">时长约 90 分钟 · 主讲：陆见川</div>
+          </article>
+          <article class="program" data-cat="game">
+            <div class="time">周三 19:30 <small>游戏互动</small></div>
+            <h3>魅影9.1直播·观众同屏挑战</h3>
+            <p>观众通过弹幕指令参与关卡推进，胜负结果直接决定下一周的节目彩蛋，是魅影9.1直播参与感最强的栏目。</p>
+            <div class="meta">时长约 120 分钟 · 主讲：小满、Kite</div>
+          </article>
+          <article class="program" data-cat="life">
+            <div class="time">周四 19:00 <small>生活方式</small></div>
+            <h3>魅影9.1直播·城市夜游手册</h3>
+            <p>主播实地探访夜间街区与小店，把镜头交给城市的另一面，边走边聊，节奏松弛。</p>
+            <div class="meta">时长约 100 分钟 · 主讲：伊一</div>
+          </article>
+          <article class="program" data-cat="night">
+            <div class="time">周五 22:30 <small>深夜陪伴</small></div>
+            <h3>魅影9.1直播·午夜信箱</h3>
+            <p>读取观众来信，安静回应。这是魅影9.1直播最被长期观众喜爱的栏目，弹幕节奏会刻意放慢。</p>
+            <div class="meta">时长约 80 分钟 · 主讲：南屿、阿澈</div>
+          </article>
+          <article class="program" data-cat="music">
+            <div class="time">周六 20:00 <small>音乐现场</small></div>
+            <h3>魅影9.1直播·周末长场</h3>
+            <p>一周最长的一场，跨音乐风格串烧，并同步发布魅影9.1直播回放精剪版本。</p>
+            <div class="meta">时长约 150 分钟 · 主讲：全阵容</div>
+          </article>
+          <article class="program" data-cat="talk">
+            <div class="time">周日 19:30 <small>深度访谈</small></div>
+            <h3>魅影9.1直播·周总结与下周预告</h3>
+            <p>回顾本周高光片段，回应观众提出的改进建议，并公布下一周魅影9.1直播节目单的调整。</p>
+            <div class="meta">时长约 70 分钟 · 主讲：陆见川、伊一</div>
+          </article>
+          <article class="program" data-cat="game">
+            <div class="time">周日 21:00 <small>游戏互动</small></div>
+            <h3>魅影9.1直播·加时赛场</h3>
+            <p>面向新观众的友好场次，规则讲解更细，主播会逐条念出观众提问后再作答。</p>
+            <div class="meta">时长约 60 分钟 · 主讲：Kite</div>
+          </article>
+        </div>
+        <p class="empty-tip" id="emptyTip">当前分类下暂时没有排期，试试切换到「全部节目」。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="anchors">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Hosts</div>
+        <h2>魅影9.1直播<span>主播阵容</span>：每一种声音都有人接住</h2>
+        <p>魅影9.1直播的主播不是单一的表演者，而是各自拥有稳定风格的内容搭档。下面的四位常驻主播，构成了这个品牌最有辨识度的部分。</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播常驻主播阿澈在调音台前的侧影" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>阿澈 · 声音的定调者</h3>
+            <p>负责魅影9.1直播音乐现场的声音设计，擅长把直播间调成接近小型剧场的混响。她的开场通常很轻，几句话之后就把气氛收拢起来，观众习惯称她为「魅影9.1直播的第一帧」。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1286" aria-label="为阿澈点赞">♡ 点赞 <span class="num">1286</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播主播陆见川在访谈环节手持话筒与嘉宾交流" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>陆见川 · 访谈的提问者</h3>
+            <p>魅影9.1直播深度访谈栏目的主持人，问题密度高但从不咄咄逼人。他习惯在采访结束后补一句「你可以再想一想」，这句话也被做成了魅影9.1直播的固定收尾彩蛋。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="964" aria-label="为陆见川点赞">♡ 点赞 <span class="num">964</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播主播小满在互动环节面对屏幕上滚动的弹幕" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>小满 · 弹幕的翻译官</h3>
+            <p>负责把涌进直播间的上千条弹幕读成有节奏的段落，是魅影9.1直播游戏互动场里的关键角色。她记观众ID的速度惊人，长期观众常被直接点名，这种被记住的感觉留住了很多人。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1532" aria-label="为小满点赞">♡ 点赞 <span class="num">1532</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播主播伊一在夜间街区进行户外连线拍摄" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>伊一 · 深夜的观察者</h3>
+            <p>移动机位的执行者，负责把魅影9.1直播带到街头与小店。她说话不急，镜头常常停在某个细节上不肯走，观众留言说这是魅影9.1直播最像纪录片的部分。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1108" aria-label="为伊一点赞">♡ 点赞 <span class="num">1108</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="replay">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Replay</div>
+        <h2>魅影9.1直播<span>回放精选</span>：错过的夜晚在这里补上</h2>
+        <p>魅影9.1直播回放并非简单录屏，而是经过二次剪辑与字幕处理的版本。每期回放会保留完整的现场节奏，同时补上当时观众来不及看清的细节与时间轴标注。</p>
+      </div>
+      <div class="grid-3">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播回放中乐队与主播同框演出的舞台画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>周末长场 · 第三十四回</h3>
+            <p>这一期魅影9.1直播回放完整保留了乐队即兴段落，字幕组额外标注了乐器进入的时间点，适合反复回看。评论区有人把这期当作夜跑的背景音。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="742" aria-label="为周末长场第三十四回回放点赞">♡ 点赞 <span class="num">742</span></button>
+              <span class="share-tip">链接已就绪</span>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播回放深夜信箱栏目中桌面台灯与信件的静物画面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>午夜信箱 · 第 58 封来信</h3>
+            <p>魅影9.1直播回放中少见的静场，几乎全程只有人声与纸张摩擦声。主持人读完信后留了四十秒空白，这四十秒在回放里被完整保留，没有剪掉。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="915" aria-label="为午夜信箱第58封来信回放点赞">♡ 点赞 <span class="num">915</span></button>
+              <span class="share-tip">链接已就绪</span>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=700&q=70"
+               alt="魅影9.1直播回放城市夜游手册栏目拍摄的夜间街道灯光长镜头" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>城市夜游手册 · 桥下集合</h3>
+            <p>本期魅影9.1直播回放跟拍了三处夜间营业的小店，镜头移动稳定，环境声保留完整。片尾附上了路线示意图，观众可自行前往同一段路线。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="658" aria-label="为城市夜游手册桥下集合回放点赞">♡ 点赞 <span class="num">658</span></button>
+              <span class="share-tip">链接已就绪</span>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Insight</div>
+        <h2>魅影9.1直播<span>看点解析</span>：把一场直播拆开来看</h2>
+        <p>魅影9.1直播为什么能让人固定在每晚七点打开页面？答案不在某个环节，而在编排逻辑、节奏控制与观众关系这三层结构的配合。</p>
+      </div>
+      <div class="articles">
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">编排</span><span class="tag-pill">节奏</span></div>
+          <h3>固定时段，才有固定的期待</h3>
+          <p>魅影9.1直播把开播时间锁死在每晚 19:00，即便当天节目内容有所调整，时间点也不动。稳定的时间锚点让观众形成条件反射，这比任何推广都更省力。品牌在魅影9.1直播节目单中的每一次微调，都只改内容不改时间，观众因此不必反复确认。</p>
+        </article>
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">互动</span><span class="tag-pill">弹幕</span></div>
+          <h3>弹幕不是噪音，而是第二层叙事</h3>
+          <p>在魅影9.1直播的直播间里，弹幕会被主播逐条念出、回应、甚至当场改写节目走向。魅影9.1直播把弹幕视为一条平行叙事线，与主播的声音轨交织在一起。经过剪辑的魅影9.1直播回放也会保留这些互动痕迹，让回看的人仍能感到当时的现场温度。</p>
+        </article>
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">视觉</span><span class="tag-pill">灯光</span></div>
+          <h3>克制的视觉，是为了让内容浮上来</h3>
+          <p>魅影9.1直播的布光偏向低饱和与侧向光，画面中很少出现抢眼的装饰元素。制作团队认为直播的说服力来自人本身，于是把视觉系统压到最低限度，只在转场时用一束暖光做出提示。这套语言在魅影9.1直播的每一场音乐现场里都能被辨认出来。</p>
+        </article>
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">陪伴</span><span class="tag-pill">长期</span></div>
+          <h3>深夜场存在的意义</h3>
+          <p>魅影9.1直播的深夜信箱栏目从第五期开始成为固定安排，它服务的是那些在夜里还醒着的人。内容不追求信息密度，而追求在场感。很多观众从第一期一直听到现在，魅影9.1直播的评论区里可以看到他们互相打招呼，形成了一种低强度的社群。</p>
+        </article>
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">幕后</span><span class="tag-pill">制作</span></div>
+          <h3>一夜舞台如何被搭建出来</h3>
+          <p>一场魅影9.1直播的筹备通常提前三天启动：第一天确认环节与嘉宾，第二天完成布景与设备测试，当天下午四点开始带机彩排。魅影9.1直播回放片尾的滚动字幕里列出了完整团队名单，观众能看到灯光、收音、字幕、剪辑四个岗位的分工。</p>
+        </article>
+
+        <article class="article">
+          <div class="article-tags"><span class="tag-pill">共创</span><span class="tag-pill">观众</span></div>
+          <h3>把节目单交出一部分给观众</h3>
+          <p>每周日的周总结场，魅影9.1直播会公开下一周魅影9.1直播节目单的草案，并留出一个空位由观众投票决定填什么。这个位置被称为「空档」，从最初的一场游戏互动到现在的户外连线，都来自这个机制。</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">FAQ</div>
+        <h2>关于魅影9.1直播的<span>常见问题</span></h2>
+        <p>第一次来看魅影9.1直播的观众最常遇到的疑问，集中整理在这里。点击问题即可展开查看完整回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影9.1直播每天几点开播？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>魅影9.1直播的标准开播时间为每晚 19:00，周五深夜场延后至 22:30。具体场次以「魅影9.1直播节目单」区域显示的时间为准，遇到特殊安排会提前一天在节目单中标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">错过的场次在哪里看魅影9.1直播回放？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页「魅影9.1直播回放精选」区域会持续更新近期场次。回放通常在直播结束后 12 小时内上线，包含完整的字幕与时间轴标注，方便直接跳转到感兴趣的段落。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影9.1直播的主播是固定的吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>魅影9.1直播目前有四位常驻主播，分别负责音乐现场、深度访谈、游戏互动与生活方式四类栏目。周六的周末长场由全阵容轮流出镜，每周日的周总结场则由两位主持人搭配主持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众可以参与魅影9.1直播的内容决定吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。魅影9.1直播每周日在周总结场留下一处「空档」，由观众投票决定下周填充的栏目。此外，游戏互动场的关卡走向也由实时弹幕投票决定，票数会被实时统计并展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魅影9.1直播适合什么样的观众？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>魅影9.1直播的节目线覆盖了从轻松陪伴到深度访谈的多个层次，既有适合做背景音的音乐现场，也有需要静下来听的深夜信箱。观众可以只挑一类栏目看，也可以完整跟随一周的节奏。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="tag">Talk</div>
+        <h2>魅影9.1直播<span>观众互动</span>区</h2>
+        <p>观众在魅影9.1直播留下的部分留言。你可以点击「展开更多」查看折叠的评论，也可以用上方卡片里的点赞、收藏按钮记录你喜欢的场次。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="who">夜行灯 <small>来自魅影9.1直播 · 周三场次</small></div>
+          <p>第一次在魅影9.1直播听到小满把弹幕从头念到尾，居然一点都不觉得吵。后来每期都开着当背景音，已经连续看了一个月。</p>
+        </div>
+        <div class="comment">
+          <div class="who">桥下散步 <small>来自魅影9.1直播 · 周四场次</small></div>
+          <p>城市夜游手册那期我跟着魅影9.1直播的镜头走了一遍同样的路线，白天去看完全不一样，很奇妙的体验。</p>
+        </div>
+        <div class="comment">
+          <div class="who">四十秒的空白 <small>来自魅影9.1直播 · 周五深夜场</small></div>
+          <p>午夜深箱读信之后留白的那一段是魅影9.1直播最打动我的设计，没有人催着说话，反而更想继续待着。</p>
+        </div>
+        <div id="moreComments" hidden>
+          <div class="comment">
+            <div class="who">调音师学徒 <small>来自魅影9.1直播 · 周二场次</small></div>
+            <p>做音频相关的工作，看魅影9.1直播的长桌对谈学到了不少实战思路，尤其是关于混响的那一段。</p>
+          </div>
+          <div class="comment">
+            <div class="who">周日不加班 <small>来自魅影9.1直播 · 周日场次</small></div>
+            <p>每周日跟着魅影9.1直播节目单投票选下周的栏目，已经成了一个小仪式。上周投的那档居然真的排上了。</p>
+          </div>
+        </div>
+        <button class="btn btn-ghost" id="moreBtn" aria-expanded="false" aria-controls="moreComments">展开更多留言</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>魅影9.1直播</h4>
+        <p>魅影9.1直播每晚 19:00 准时上线，以固定时段、稳定风格与长期陪伴为底色，提供音乐现场、深度访谈、游戏互动、生活方式与深夜陪伴五条内容线。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#schedule">魅影9.1直播节目单</a></li>
+          <li><a href="#anchors">主播阵容</a></li>
+          <li><a href="#replay">魅影9.1直播回放</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>栏目入口</h4>
+        <ul>
+          <li><a href="#schedule">音乐现场</a></li>
+          <li><a href="#schedule">深度访谈</a></li>
+          <li><a href="#schedule">游戏互动</a></li>
+          <li><a href="#schedule">深夜陪伴</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魅影9.1直播 · 保留所有权利</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 节目单筛选 ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var programs = document.querySelectorAll('.program');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      programs.forEach(function(p){
+        var match = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+      showToast('已筛选：' + chip.textContent);
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('active')){
+        n = n - 1;
+        btn.classList.remove('active');
+        numEl.textContent = n;
+        btn.setAttribute('data-count', n);
+        showToast('已取消点赞');
+      }else{
+        n = n + 1;
+        btn.classList.add('active');
+        numEl.textContent = n;
+        btn.setAttribute('data-count', n);
+        showToast('点赞成功，感谢支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      btn.classList.toggle('ranting', !pressed);
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('mouseenter', function(){
+      var tip = card.querySelector('.share-tip');
+      if(tip) tip.classList.add('show');
+    });
+    card.addEventListener('mouseleave', function(){
+      var tip = card.querySelector('.share-tip');
+      if(tip) tip.classList.remove('show');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = null;
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 评论折叠 ---------- */
+  var moreBtn = document.getElementById('moreBtn');
+  var moreComments = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+    if(expanded){
+      moreComments.hidden = true;
+      moreBtn.setAttribute('aria-expanded','false');
+      moreBtn.textContent = '展开更多留言';
+    }else{
+      moreComments.hidden = false;
+      moreBtn.setAttribute('aria-expanded','true');
+      moreBtn.textContent = '收起留言';
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.meiying91.example/#website",
+      "name": "魅影9.1直播",
+      "url": "https://www.meiying91.example/",
+      "inLanguage": "zh-CN",
+      "description": "魅影9.1直播官方站点，提供魅影9.1直播节目单、魅影9.1直播回放与主播阵容信息。"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.meiying91.example/#brand",
+      "name": "魅影9.1直播",
+      "description": "魅影9.1直播是每晚固定开播的实时互动演播品牌，涵盖音乐现场、深度访谈、游戏互动、生活方式与深夜陪伴内容线。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.meiying91.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "魅影9.1直播每天几点开播？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "魅影9.1直播的标准开播时间为每晚 19:00，周五深夜场延后至 22:30，具体以节目单为准。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "错过的场次在哪里看魅影9.1直播回放？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "页面中的回放精选区域持续更新近期场次，回放通常在直播结束后 12 小时内上线。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "魅影9.1直播的主播是固定的吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "魅影9.1直播目前有四位常驻主播，分别负责音乐现场、深度访谈、游戏互动与生活方式四类栏目。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
